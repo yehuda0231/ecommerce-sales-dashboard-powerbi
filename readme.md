@@ -22,6 +22,23 @@ ecommerce-sales-dashboard-powerbi/
 │   └── product_analysis.png
 │
 └── README.md
+## 📂 Project Structure
+
+```
+ecommerce-sales-dashboard-powerbi/
+│
+├── dashboard/
+│   └── ecommerce_dashboard.pbix
+│
+├── dataset/
+│   └── Sample - Superstore.csv
+│
+├── screenshots/
+│   ├── overview.png
+│   └── product_analysis.png
+│
+└── README.md
+```
 
 ---
 
