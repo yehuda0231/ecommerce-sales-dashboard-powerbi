@@ -6,24 +6,6 @@ This project presents an interactive sales dashboard built using Power BI based 
 The dashboard provides insights into revenue, profit, customer performance, and product analysis.
 
 ---
-
-## 📂 Project Structure
-
-ecommerce-sales-dashboard-powerbi/
-│
-├── dashboard/
-│   └── ecommerce_dashboard.pbix
-│ 
-├── dataset/
-│   └── Sample - Superstore.csv
-│
-├── screenshots/
-│   ├── overview.png
-│   └── product_analysis.png
-│
-└── README.md
-## 📂 Project Structure
-
 ```
 ecommerce-sales-dashboard-powerbi/
 │
